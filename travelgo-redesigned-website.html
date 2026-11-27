@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TravelGo — find your next unforgettable escape.">
+<title>TravelGo | Explore More</title>
+<style>
+:root{--ink:#172b3a;--muted:#687b88;--teal:#087e83;--mint:#dff5ee;--coral:#ff8068;--cream:#fffaf3;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream)}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 18px #172b3a0b}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1.4px}.logo span{color:var(--teal)}nav{display:flex;gap:30px}nav a{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}nav a:hover{color:var(--teal)}.nav-btn,.primary{background:var(--teal);color:#fff!important;border:0;border-radius:30px;padding:12px 20px;text-decoration:none;font-weight:750;cursor:pointer}
+main{max-width:1180px;margin:auto;padding:34px 26px 90px}
+.hero{min-height:480px;border-radius:30px;overflow:hidden;position:relative;background:linear-gradient(90deg,#102b39e8 0%,#102b3980 48%,#102b3910 100%),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:7%;color:white}
+.hero-content{max-width:590px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2.3px;font-weight:850;color:var(--coral)}h1{font-size:clamp(43px,6.5vw,76px);line-height:.99;letter-spacing:-3.8px;margin:16px 0}.hero p{font-size:16px;line-height:1.7;color:#f0f6f6;max-width:470px}.hero .primary{display:inline-block;margin-top:15px;background:var(--coral);color:#172b3a!important}
+.search-panel{position:relative;margin:-35px auto 65px;width:90%;background:#fff;border-radius:18px;padding:16px;box-shadow:0 18px 55px #172b3a18;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:center}.field{padding:5px 13px;border-right:1px solid #e7ecea}.field label{display:block;font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:1px}.field input,.field select{border:0;outline:0;background:transparent;color:var(--ink);font-size:14px;font-weight:650;padding:8px 0;width:100%}.search-panel button{border:0;border-radius:12px;background:var(--teal);color:#fff;padding:15px 22px;font-weight:800;cursor:pointer}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0}.section-head h2{font-size:30px;letter-spacing:-1.2px;margin:8px 0}.section-head p{color:var(--muted);font-size:14px;margin:0}.text-link{color:var(--teal);font-weight:800;text-decoration:none;font-size:13px}
+.destinations{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.destination{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 25px #172b3a0b;transition:.22s}.destination:hover{transform:translateY(-5px);box-shadow:0 15px 35px #172b3a18}.photo{height:205px;background-size:cover;background-position:center;position:relative}.tag{position:absolute;top:14px;left:14px;background:#fff;padding:7px 11px;border-radius:30px;font-size:11px;font-weight:850}.details{padding:17px}.details h3{margin:0 0 5px;font-size:18px}.details p{margin:0;color:var(--muted);font-size:13px}.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:13px;border-top:1px solid #edf0ed;font-size:12px;color:var(--muted)}.price{font-size:15px;color:var(--teal);font-weight:900}
+.why{margin-top:70px;background:var(--mint);border-radius:25px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.why h2{font-size:32px;letter-spacing:-1.3px;margin:8px 0}.why p{color:#536c70;line-height:1.7}.perks{display:grid;grid-template-columns:1fr 1fr;gap:15px}.perk{background:#ffffffbd;padding:17px;border-radius:15px}.perk b{display:block;margin:7px 0}.perk span{font-size:12px;color:var(--muted)}
+footer{background:#132c3a;color:#dce9e8;padding:30px 7%;display:flex;justify-content:space-between;gap:15px;font-size:12px}
+@media(max-width:760px){nav{display:none}.hero{min-height:440px;padding:8%}.search-panel{grid-template-columns:1fr 1fr;width:94%;margin-top:-25px}.field:nth-child(2){border:0}.destinations{grid-template-columns:1fr 1fr}.photo{height:155px}.why{grid-template-columns:1fr;padding:25px}}
+@media(max-width:480px){main{padding:18px 14px 65px}.hero{min-height:420px;border-radius:22px}.hero h1{letter-spacing:-2px}.search-panel{grid-template-columns:1fr;margin-bottom:45px}.field{border-right:0;border-bottom:1px solid #e7ecea}.search-panel button{width:100%}.destinations{grid-template-columns:1fr}.photo{height:195px}.section-head h2{font-size:25px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="logo">Travel<span>Go.</span></div><nav><a href="#destinations">Destinations</a><a href="#why">Why TravelGo</a><a href="#contact">Contact</a></nav><a class="nav-btn" href="#search">Plan a trip ↗</a></header>
+<main>
+<section class="hero"><div class="hero-content"><div class="eyebrow">Make room for wonder</div><h1>Find your next<br>great escape.</h1><p>From sun-soaked beaches to mountain hideaways, discover places that turn ordinary days into unforgettable stories.</p><a class="primary" href="#destinations">Explore destinations →</a></div></section>
+<section class="search-panel" id="search">
+<div class="field"><label>Where to?</label><input id="place" placeholder="Search a destination"></div>
+<div class="field"><label>Travel style</label><select id="style"><option>Any adventure</option><option>Beach escape</option><option>Nature & mountains</option><option>City exploration</option></select></div>
+<div class="field"><label>When?</label><input id="date" type="month"></div>
+<button onclick="findTrip()">Find a trip</button>
+</section>
+<section id="destinations"><div class="section-head"><div><div class="eyebrow">A little inspiration</div><h2>Popular destinations</h2><p>Places worth adding to your wish list.</p></div><a class="text-link" href="#search">Plan your trip ↗</a></div>
+<div class="destinations">
+<article class="destination"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85')"><span class="tag">BEACH ESCAPE</span></div><div class="details"><h3>Goa, India</h3><p>Golden beaches and laid-back days</p><div class="bottom"><span>☀ Coastal getaway</span><span class="price">Explore →</span></div></div></article>
+<article class="destination"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=900&q=85')"><span class="tag">NATURE</span></div><div class="details"><h3>Munnar, India</h3><p>Tea gardens and misty mountains</p><div class="bottom"><span>🌿 Hill retreat</span><span class="price">Explore →</span></div></div></article>
+<article class="destination"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85')"><span class="tag">ADVENTURE</span></div><div class="details"><h3>Swiss Alps</h3><p>Alpine views and fresh mountain air</p><div class="bottom"><span>🏔 Mountain escape</span><span class="price">Explore →</span></div></div></article>
+</div></section>
+<section class="why" id="why"><div><div class="eyebrow">Travel made simpler</div><h2>Less planning stress.<br>More living the moment.</h2><p>TravelGo brings inspiration and trip planning together in one friendly place. Find an idea, choose your vibe and start imagining the journey.</p></div><div class="perks"><div class="perk">🧭<b>Fresh inspiration</b><span>Discover places for every kind of traveller.</span></div><div class="perk">💡<b>Easy planning</b><span>Keep your destination ideas in one place.</span></div><div class="perk">🌍<b>More to explore</b><span>From local gems to faraway favourites.</span></div><div class="perk">♡<b>Your kind of trip</b><span>Choose the experience that feels right.</span></div></div></section>
+</main>
+<footer id="contact"><span><b>TravelGo.</b> — Find your next great escape.</span><span>Concept website redesign · Made for curious travellers ✦</span></footer>
+<script>
+function findTrip(){const place=document.getElementById('place').value.trim();const style=document.getElementById('style').value;const date=document.getElementById('date').value;let msg=place?'Destination: '+place:'No destination entered';msg+='\nTravel style: '+style;if(date)msg+='\nMonth: '+date;alert(msg+'\n\nThanks for exploring TravelGo! This is a front-end demo; booking is not enabled.');}
+</script>
+</body></html>
